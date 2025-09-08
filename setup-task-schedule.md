@@ -24,4 +24,5 @@ docker-checker.bat \
 down.bat \
 and up.bat \
 make sure that `Start in (optional):` pointing to the du scripts folder on all of them otherwise it will failed \
-should work all windows that docker support on
+should work all windows that docker support o \
+<img width="767" height="590" alt="image" src="https://github.com/user-attachments/assets/be75acc5-bd02-4018-9039-6ecc8c377787" />
