@@ -1,4 +1,4 @@
-# Welcome to the du-script wiki!
+# How to auto start at system boot!
 
 you wondering if you could start your DU Server on system startup \
 Yes only if you are using Docker then these script will work 
