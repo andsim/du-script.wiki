@@ -19,7 +19,7 @@ Next
 3. this look like this \
 <img width="561" height="617" alt="image" src="https://github.com/user-attachments/assets/71fa1f00-a19d-40a2-b809-58ddd5c6c2de" /> \
 
-**on each actions  must nr follow in this order** \
+**on each actions must follow in this order** \
 docker-checker.bat \
 down.bat \
 and up.bat \
