@@ -20,9 +20,9 @@ Next
 <img width="561" height="617" alt="image" src="https://github.com/user-attachments/assets/71fa1f00-a19d-40a2-b809-58ddd5c6c2de" /> \
 
 **on each actions must follow in this order** \
-docker-checker.bat \
-down.bat \
-and up.bat \
+1. docker-checker.bat \
+1. down.bat \
+1. and up.bat \
 make sure that `Start in (optional):` pointing to the du scripts folder on all of them otherwise it will failed \
 should work all windows that docker support on \
 <img width="767" height="590" alt="image" src="https://github.com/user-attachments/assets/be75acc5-bd02-4018-9039-6ecc8c377787" />
