@@ -1,2 +1,0 @@
-*How to auto start at system boot!*
-forget about task schedule
