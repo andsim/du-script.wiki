@@ -5,7 +5,7 @@ here you can auto start without need you
 
 Task Schedule doesnt work.. that i tries
 
-if you found away in another way in windows 
+if you found in another way in windows 
 
 
 open new issues thank you
