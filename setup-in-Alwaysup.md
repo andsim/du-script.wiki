@@ -5,7 +5,7 @@
 
 
 # setup
-1. run Alwaysup (*if you dont have this see #link)
+1. run Alwaysup (*if you dont have this see [link](https://github.com/andsim/du-script/wiki/Alwaysup))
 2. click on tool with + icon
  
 
