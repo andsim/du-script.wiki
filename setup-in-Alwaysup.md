@@ -13,7 +13,7 @@
 <img width="1857" height="1132" alt="image" src="https://github.com/user-attachments/assets/f760a3fc-f399-40ca-b0cc-70c6f0475f04" />
 
 
-then full in 
+then fIll in 
 
 
 <img width="561" height="755" alt="image" src="https://github.com/user-attachments/assets/ea6cb90e-9cb0-4cc1-aac8-c70f34b02073" /> 
@@ -31,7 +31,7 @@ make sure you get instantrestart.bat and docker-checker.bat from my git and put 
 <img width="540" height="762" alt="image" src="https://github.com/user-attachments/assets/e4f54e6a-ddc4-4a3b-b86a-c96e528a7dab" />
 
 
-7. then goto startup thrn follow in picture below
+7. then goto startup tab then follow the blue checkmark should enabled in picture below
 
 
 <img width="547" height="756" alt="image" src="https://github.com/user-attachments/assets/33491093-11cd-4709-97aa-5371586305e7" />
